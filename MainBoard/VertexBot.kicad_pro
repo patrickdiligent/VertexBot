@@ -490,27 +490,34 @@
       {
         "name": "Wires-3.3V",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 2,
+        "priority": 3,
         "schematic_color": "rgb(255, 153, 0)"
       },
       {
-        "name": "Wires-5V",
+        "name": "Wires-5V_R1",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 3,
+        "priority": 4,
+        "schematic_color": "rgb(255, 0, 0)",
+        "track_width": 0.3
+      },
+      {
+        "name": "Wires-5V_R2",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
         "schematic_color": "rgb(194, 0, 0)",
         "track_width": 0.3
       },
       {
         "name": "Wires-GND",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 1,
+        "priority": 2,
         "schematic_color": "rgb(0, 0, 255)",
         "track_width": 2.3
       },
       {
-        "name": "wires-4A",
+        "name": "wires-bat",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 0,
+        "priority": 1,
         "schematic_color": "rgb(132, 0, 132)",
         "track_width": 2.3
       }
@@ -522,8 +529,8 @@
     "netclass_assignments": null,
     "netclass_patterns": [
       {
-        "netclass": "Wires-5V",
-        "pattern": "5V"
+        "netclass": "Wires-5V_R1",
+        "pattern": "5V_R1"
       },
       {
         "netclass": "Wires-3.3V",
@@ -538,7 +545,7 @@
         "pattern": "GND"
       },
       {
-        "netclass": "wires-4A",
+        "netclass": "wires-bat",
         "pattern": "Vbat"
       },
       {
@@ -546,12 +553,16 @@
         "pattern": "U4-ISENSE"
       },
       {
-        "netclass": "wires-4A",
+        "netclass": "wires-bat",
         "pattern": "Vin"
       },
       {
-        "netclass": "wires-4A",
+        "netclass": "wires-bat",
         "pattern": "SWITCH"
+      },
+      {
+        "netclass": "Wires-5V_R2",
+        "pattern": "5V_R2"
       }
     ]
   },
