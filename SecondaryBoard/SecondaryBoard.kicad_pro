@@ -761,7 +761,7 @@
         "uuid": "ff513067-0c10-4a16-9676-4f174c73a120"
       }
     ],
-    "used_designators": "#FLG4-5,#FLG7,#PWR2,C1-2,D2,H1-2,J1-2,J4,R1,R11-12,SW2,TP1,TP3-4,TP6,U3,U7-8,U15",
+    "used_designators": "#FLG4-5,#FLG7,#PWR2,C1-2,D2,H1-2,J1-4,R1,R11-12,SW2,TP1,TP3-4,TP6,U3,U7-8,U15",
     "variants": []
   },
   "sheets": [
