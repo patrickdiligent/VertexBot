@@ -768,7 +768,7 @@
 	(footprint "Connector_PinHeader_2.54mm:PinHeader_2x04_P2.54mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "539dfc5e-e236-4f57-a41b-8d77379ccb40")
-		(at 105.795 92.705 90)
+		(at 105.795 94.805 90)
 		(descr "Through hole angled pin header, 2x04, 2.54mm pitch, 6mm pin length, double rows")
 		(tags "Through hole angled pin header THT 2x04 2.54mm double row")
 		(property "Reference" "J3"
@@ -4902,6 +4902,44 @@
 	(dimension
 		(type orthogonal)
 		(layer "Dwgs.User")
+		(uuid "5f6d2e41-972e-4a85-afd9-c6615c34d211")
+		(pts
+			(xy 102 88.2) (xy 102.9 96.2)
+		)
+		(height 0)
+		(orientation 1)
+		(format
+			(prefix "")
+			(suffix "")
+			(units 3)
+			(units_format 0)
+			(precision 4)
+			(suppress_zeroes yes)
+		)
+		(style
+			(thickness 0.1)
+			(arrow_length 1.27)
+			(text_position_mode 0)
+			(arrow_direction outward)
+			(extension_height 0.58642)
+			(extension_offset 0.5)
+			(keep_text_aligned yes)
+		)
+		(gr_text "8"
+			(at 100.85 92.2 90)
+			(layer "Dwgs.User")
+			(uuid "5f6d2e41-972e-4a85-afd9-c6615c34d211")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+	)
+	(dimension
+		(type orthogonal)
+		(layer "Dwgs.User")
 		(uuid "6f3f1d7d-145c-414e-927d-1caf87ddd402")
 		(pts
 			(xy 97.5 94.8) (xy 116.5 81.3)
@@ -5043,6 +5081,44 @@
 			(at 139.65 105 90)
 			(layer "Dwgs.User")
 			(uuid "ae541858-f9f9-471a-b0f1-b551d60f845e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+	)
+	(dimension
+		(type orthogonal)
+		(layer "Dwgs.User")
+		(uuid "b12aa778-d91f-4f82-924e-82b0495eb1fa")
+		(pts
+			(xy 102 80.2) (xy 102 88.2)
+		)
+		(height 0)
+		(orientation 1)
+		(format
+			(prefix "")
+			(suffix "")
+			(units 3)
+			(units_format 0)
+			(precision 4)
+			(suppress_zeroes yes)
+		)
+		(style
+			(thickness 0.1)
+			(arrow_length 1.27)
+			(text_position_mode 0)
+			(arrow_direction outward)
+			(extension_height 0.58642)
+			(extension_offset 0.5)
+			(keep_text_aligned yes)
+		)
+		(gr_text "8"
+			(at 100.85 84.2 90)
+			(layer "Dwgs.User")
+			(uuid "b12aa778-d91f-4f82-924e-82b0495eb1fa")
 			(effects
 				(font
 					(size 1 1)
