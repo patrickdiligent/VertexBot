@@ -135,6 +135,7 @@
 		)
 	)
 	(footprint "MountingHole:MountingHole_3.5mm"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "0317ab32-781c-4a72-ac8d-2a4fa5b114e3")
 		(at 139.52 43.42)
@@ -267,13 +268,13 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "0386391f-0442-418c-80e2-ac60b401a44c")
-		(at 114.2525 104.58)
+		(at 23.252501 43.529999)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R7"
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
-			(uuid "fd764ca2-3370-49ab-9077-c74127be9392")
+			(uuid "4778b071-1300-4803-bb9c-e557f18434ff")
 			(effects
 				(font
 					(size 1 1)
@@ -284,7 +285,7 @@
 		(property "Value" "10K"
 			(at 0 1.43 0)
 			(layer "F.Fab")
-			(uuid "0dbd63e7-533c-4bb6-be99-4d7d0d978744")
+			(uuid "d69399b7-9a45-4740-a68a-43dc74f5a356")
 			(effects
 				(font
 					(size 1 1)
@@ -296,7 +297,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b0e7c577-6f47-429c-953f-bce1f1bd5c51")
+			(uuid "ae3652e8-7e48-48db-9e21-238ce9b539d8")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -308,7 +309,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9e7d1756-a698-48c9-bc3b-a659df76d935")
+			(uuid "fcfbbf8c-8012-44c8-98c9-8bc3f9eaeca7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -499,13 +500,13 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "04dfbdee-429c-40f8-9b4a-45e0aabda503")
-		(at 150.57 100.15 90)
+		(at 54.670001 8.999999 90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "capacitor handsolder")
 		(property "Reference" "C5"
 			(at -0.2032 1.4732 90)
 			(layer "F.SilkS")
-			(uuid "edba2fc3-cbcc-4316-851e-41204f34f18d")
+			(uuid "61d1cab3-de99-491c-92c2-aebda2434c30")
 			(effects
 				(font
 					(size 1 1)
@@ -516,7 +517,7 @@
 		(property "Value" "100nF"
 			(at 0 1.43 90)
 			(layer "F.Fab")
-			(uuid "1b76bc35-e4f5-4363-8ee9-8b1c4eb1ad4e")
+			(uuid "3ceba88e-4c1c-497b-9d7e-c395af239775")
 			(effects
 				(font
 					(size 1 1)
@@ -528,7 +529,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7d2c2993-8b38-410b-85f2-a99b5057ce5e")
+			(uuid "1c251670-41f8-48de-b63a-87eab50c906a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -540,7 +541,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8726af5c-8b9d-427b-b23f-4cddc6530e79")
+			(uuid "f6c834e7-be37-4714-9796-b8d668054c45")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -731,13 +732,13 @@
 	(footprint "Package_TO_SOT_SMD:SOT-23"
 		(layer "F.Cu")
 		(uuid "075604ab-7712-4e5a-b253-bf6d343247b3")
-		(at 105.1625 97.1375)
+		(at 14.162501 36.087499)
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236), generated with kicad-footprint-generator ipc_gullwing_generator.py")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "Q1"
 			(at 0 -2.4 0)
 			(layer "F.SilkS")
-			(uuid "9d43e186-fce1-4d84-bb1e-b9347716e79c")
+			(uuid "cd409c5b-1783-4551-bc8c-0348548397e2")
 			(effects
 				(font
 					(size 1 1)
@@ -748,7 +749,7 @@
 		(property "Value" "BSS138"
 			(at 0 2.4 0)
 			(layer "F.Fab")
-			(uuid "cd0c33ce-c2a6-4be1-b807-54f3950f72aa")
+			(uuid "e8bfa4cc-f47e-4a0e-a995-734ba48bafa0")
 			(effects
 				(font
 					(size 1 1)
@@ -760,7 +761,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1e8882b9-3f0a-48e1-86d1-74588e82bef9")
+			(uuid "8b6b314e-eedc-4081-b7e8-49d15c691cae")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -772,7 +773,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0922198e-7fd5-4672-aa03-83dd5206b562")
+			(uuid "01e0e228-da44-49b9-a54c-3d119bd1d304")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1097,12 +1098,12 @@
 	(footprint "Vertex_Bot:OLED_0_96_INCH"
 		(layer "F.Cu")
 		(uuid "0764a432-7fc2-4031-b9e1-a8e9eea462e6")
-		(at 91.0062 76.979 90)
+		(at -4.893799 -14.171001 90)
 		(property "Reference" "U6"
 			(at 0 -2.54 90)
 			(unlocked yes)
 			(layer "F.SilkS")
-			(uuid "cef117c4-f746-47af-b65d-7f78796dd3b7")
+			(uuid "29696c71-cd4f-4301-a26b-ca2acaf8e176")
 			(effects
 				(font
 					(size 1 1)
@@ -1115,7 +1116,7 @@
 			(unlocked yes)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "9bcbf733-a9ef-4d5e-aaea-26e0cefd52db")
+			(uuid "0d9ddd4f-0a16-4121-88d1-fbd705c5badf")
 			(effects
 				(font
 					(size 1 1)
@@ -1128,7 +1129,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3e76a976-aa1b-4a03-9802-a2bfaed9a921")
+			(uuid "687c9b5a-5784-4d77-be5f-4df66ba2d86c")
 			(effects
 				(font
 					(size 1 1)
@@ -1141,7 +1142,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "da8594ce-006a-4024-8349-68d6261a1364")
+			(uuid "dbd1b6a5-031b-4208-bebe-545e16d027b0")
 			(effects
 				(font
 					(size 1 1)
@@ -1476,13 +1477,13 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "104ff029-72ec-4000-a00d-c62b09b82df0")
-		(at 140 98.86 -90)
+		(at 44.100001 7.709999 -90)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R20"
 			(at 0.1778 1.4478 90)
 			(layer "F.SilkS")
-			(uuid "8aa636c5-4d72-4f43-9a55-1ed89a90a6b4")
+			(uuid "34affd72-35d3-407a-b525-b52e3b2eb8c5")
 			(effects
 				(font
 					(size 1 1)
@@ -1493,7 +1494,7 @@
 		(property "Value" "1K"
 			(at 0 1.43 90)
 			(layer "F.Fab")
-			(uuid "43517af7-2f1a-42f4-a1fd-106514bc05a0")
+			(uuid "7562f090-8b55-4a22-afd6-40dfdb893b15")
 			(effects
 				(font
 					(size 1 1)
@@ -1505,7 +1506,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b5821c50-ddca-4695-9ebe-4748f6afe1db")
+			(uuid "703384a8-80b3-4b48-a5eb-864927220220")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1517,7 +1518,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "91bd2122-d39d-4edd-828d-ec33226b445a")
+			(uuid "c04244ca-9b38-4c47-a948-3f384c315df6")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1708,13 +1709,13 @@
 	(footprint "Vertex_Bot:DGQ10_2P18X1P72"
 		(layer "F.Cu")
 		(uuid "1074492f-cdc1-4215-86c3-e0e209acedf6")
-		(at 145.7989 100.5 180)
+		(at 49.898901 9.349999 180)
 		(tags "DRV8830DGQR ")
 		(property "Reference" "U4"
 			(at 0 -2.5146 180)
 			(unlocked yes)
 			(layer "F.SilkS")
-			(uuid "cfca1c1d-a6c3-408d-88cf-42ff9152bd98")
+			(uuid "3eead9a1-d56f-4455-8401-80accf6de25a")
 			(effects
 				(font
 					(size 1 1)
@@ -1726,7 +1727,7 @@
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
-			(uuid "65544a3a-3468-49e0-ab78-510298ebf728")
+			(uuid "a704506c-ccf2-4040-b59b-298ac21cec9f")
 			(effects
 				(font
 					(size 1 1)
@@ -1738,7 +1739,7 @@
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c6f6db29-875b-4351-9e79-b981674595e3")
+			(uuid "d372db04-5501-4132-b06c-39c69916031a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1750,7 +1751,7 @@
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3bbda3a5-015b-4faf-b0be-06af31afd086")
+			(uuid "c596fa77-d9b5-484f-8ba1-3a98794f28f4")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2708,6 +2709,7 @@
 		)
 	)
 	(footprint "MountingHole:MountingHole_3.5mm"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "114ba340-4090-4b1b-8ae4-5f7685fe5847")
 		(at 120.33 39.58)
@@ -2840,14 +2842,14 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "148a6262-3dde-465b-a67e-ff7c3927c3b0")
-		(at 138.21 86.82 -90)
+		(at 42.310001 -4.330001 -90)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R14"
 			(at -0.0254 1.4478 90)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "8c9ae13c-cf10-477a-893d-c4e9556367af")
+			(uuid "74b1dc8a-ea27-4335-837c-a3f029947142")
 			(effects
 				(font
 					(size 1 1)
@@ -2858,7 +2860,7 @@
 		(property "Value" "1K"
 			(at 0 1.43 90)
 			(layer "F.Fab")
-			(uuid "4bd55d06-41a5-41a8-b38a-9174ee7fe514")
+			(uuid "ec812095-264a-4d59-8828-cd36fc5a030d")
 			(effects
 				(font
 					(size 1 1)
@@ -2870,7 +2872,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7cb0ee2b-4dc5-43e8-a834-b57c4f55d4df")
+			(uuid "85e3474b-ccc9-4398-a61f-e4fe16056b5c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2882,7 +2884,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7cff907f-82f5-4072-bad6-ebf8c3130c10")
+			(uuid "f4f8b7c1-5a87-4165-893b-8464a9e6e3dc")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3073,13 +3075,13 @@
 	(footprint "Package_TO_SOT_SMD:SOT-23"
 		(layer "F.Cu")
 		(uuid "16db73a1-6864-4a7f-9207-cba900df7821")
-		(at 114.2775 97.85)
+		(at 23.277501 36.799999)
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236), generated with kicad-footprint-generator ipc_gullwing_generator.py")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "Q3"
 			(at -0.025 -3.1125 0)
 			(layer "F.SilkS")
-			(uuid "01975bf0-fcea-4051-92e6-dd7d58025a15")
+			(uuid "40b665e5-7518-4302-b5dd-e6c356f70e11")
 			(effects
 				(font
 					(size 1 1)
@@ -3090,7 +3092,7 @@
 		(property "Value" "BSS138"
 			(at 0 2.4 0)
 			(layer "F.Fab")
-			(uuid "d96e2702-2895-4a10-807a-579431c80acf")
+			(uuid "de4141e2-4af1-4ec1-b703-0e6d136f5f26")
 			(effects
 				(font
 					(size 1 1)
@@ -3102,7 +3104,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a332585f-f2a1-4cf1-b662-513b4ec30fdb")
+			(uuid "156fc271-94b5-4897-99a9-09f7654e4c95")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3114,7 +3116,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a0136b99-512d-492d-bdf5-94e2aafc8a61")
+			(uuid "308840be-92e4-460d-b9dc-832a78650451")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3439,13 +3441,13 @@
 	(footprint "Package_TO_SOT_SMD:SOT-23"
 		(layer "F.Cu")
 		(uuid "1ace4d5f-6ce3-4257-a1e4-01c1e9157d78")
-		(at 109.7075 97.1375)
+		(at 18.707501 36.087499)
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236), generated with kicad-footprint-generator ipc_gullwing_generator.py")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "Q2"
 			(at 0 -2.4 0)
 			(layer "F.SilkS")
-			(uuid "93cd01d2-ff7c-4f02-a4cc-e33f38e1a60e")
+			(uuid "c9ab76c5-2d48-4387-860e-a2fec879c5f7")
 			(effects
 				(font
 					(size 1 1)
@@ -3456,7 +3458,7 @@
 		(property "Value" "BSS138"
 			(at 0 2.4 0)
 			(layer "F.Fab")
-			(uuid "323db4fe-dd8b-40df-b0d7-e97ba150a3b2")
+			(uuid "a7daad7d-325f-47f9-865e-9c2e07fbd50e")
 			(effects
 				(font
 					(size 1 1)
@@ -3468,7 +3470,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "dda31e43-1bd2-4f47-bdd4-39bc3d4bffea")
+			(uuid "863ba039-6b36-426f-ac62-b6d58dde5e9b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3480,7 +3482,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8f39d6c6-081b-4dae-bc86-31dcabc6d2aa")
+			(uuid "a5199b7a-ab5b-4dd7-90b6-6316ccd86935")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3803,6 +3805,7 @@
 		)
 	)
 	(footprint "MountingHole:MountingHole_3.5mm"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "2131ab1a-2a81-439e-96d1-43020011af71")
 		(at 84.93 54.23)
@@ -3933,6 +3936,7 @@
 		(embedded_fonts no)
 	)
 	(footprint "MountingHole:MountingHole_3.5mm"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "22fdde59-aeb8-4a9a-84d3-e928f0e1c621")
 		(at 74.16 70.47)
@@ -3941,7 +3945,7 @@
 		(property "Reference" "H16"
 			(at 0 -4.5 0)
 			(layer "F.SilkS")
-			(uuid "ba14837c-1808-49ad-b739-022bb52f987c")
+			(uuid "d42387ab-ac37-480c-b118-72069d8fcd57")
 			(effects
 				(font
 					(size 1 1)
@@ -3952,7 +3956,7 @@
 		(property "Value" "MountingHole"
 			(at 0 4.5 0)
 			(layer "F.Fab")
-			(uuid "eff983b5-457c-4daf-bf1c-bd1cd83685f6")
+			(uuid "4e45abe9-a2d6-4060-8d4e-be1b2dfb9eb3")
 			(effects
 				(font
 					(size 1 1)
@@ -3964,7 +3968,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f7a9686e-43fc-4e52-be26-edcdf679a0cc")
+			(uuid "0f21fd89-f898-4444-8012-4b04bc5775e4")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3975,7 +3979,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5c95bf54-6ed6-43a1-9aa8-4c40508cd4b9")
+			(uuid "2929a8d6-0695-46c0-bee8-7778b0b0fc71")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4065,13 +4069,13 @@
 	(footprint "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "283bc0e0-cdc5-4b80-af98-7d464506062f")
-		(at 139.9 95.07 -90)
+		(at 44.000001 3.919999 -90)
 		(descr "LED SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
 		(tags "LED handsolder")
 		(property "Reference" "D3"
 			(at 0 -1.65 270)
 			(layer "F.SilkS")
-			(uuid "44be3515-b81e-4405-8c1a-c3d1253f5d25")
+			(uuid "4fc32ea1-d6f0-469e-b9ce-7365b85d6ab6")
 			(effects
 				(font
 					(size 1 1)
@@ -4082,7 +4086,7 @@
 		(property "Value" "LED"
 			(at 0 1.65 270)
 			(layer "F.Fab")
-			(uuid "b6caaa26-8469-415c-ad59-d3fe87f5a09f")
+			(uuid "0006c168-72be-4d82-ba3b-73c9ecd38413")
 			(effects
 				(font
 					(size 1 1)
@@ -4094,7 +4098,7 @@
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3e16864a-fc91-4dc1-a488-f2175707effe")
+			(uuid "7cd80c5f-46ca-4121-b7e6-558a0d8d4313")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4106,7 +4110,7 @@
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "53865cf0-5e60-47c0-a00a-eaf90e167d8d")
+			(uuid "3ba81919-af18-4eb3-9fb4-221b160bf3d3")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4330,6 +4334,7 @@
 		)
 	)
 	(footprint "MountingHole:MountingHole_3.5mm"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "2e9c4378-15d1-4521-8640-62f26ff3e14b")
 		(at 101.03 70.36)
@@ -4462,13 +4467,13 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "3e04c19c-08dd-4763-ac4c-947e9242628a")
-		(at 114.2525 101.5)
+		(at 23.252501 40.449999)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R5"
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
-			(uuid "8822434b-3f8d-4f46-96ff-b3d15464680a")
+			(uuid "38d8d02a-9cea-4ab9-8ac4-ad3942338771")
 			(effects
 				(font
 					(size 1 1)
@@ -4479,7 +4484,7 @@
 		(property "Value" "10K"
 			(at 0 1.43 0)
 			(layer "F.Fab")
-			(uuid "c48b00e2-3977-4885-9d39-db6590dd1c92")
+			(uuid "a167f66a-af77-4ce2-8997-e204bbf24330")
 			(effects
 				(font
 					(size 1 1)
@@ -4491,7 +4496,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "15a1084e-c6d9-4b3f-b759-3aa93d8734ee")
+			(uuid "12e4023f-dbed-4cfb-b9e2-814d65b2a67e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4503,7 +4508,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "861ec7ab-2f6e-4847-b80f-e62ce62506e0")
+			(uuid "29eca929-dfb9-407f-a7d6-7a1e8a359ffd")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4694,13 +4699,13 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "3f88a1ec-0ea2-4f22-a469-43fcc733043f")
-		(at 109.7075 101.5)
+		(at 18.707501 40.449999)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R4"
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
-			(uuid "af2516a9-368f-427d-9da1-cb074edbee00")
+			(uuid "994824df-de1a-4396-9830-18da4dee7271")
 			(effects
 				(font
 					(size 1 1)
@@ -4711,7 +4716,7 @@
 		(property "Value" "10K"
 			(at 0 1.43 0)
 			(layer "F.Fab")
-			(uuid "37b19684-ba02-4b9d-8106-85df28fe9643")
+			(uuid "4ff4d1a6-45bf-43e3-975f-20d672af9efb")
 			(effects
 				(font
 					(size 1 1)
@@ -4723,7 +4728,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "868bbd57-c611-45f0-a774-21122ddf7492")
+			(uuid "14594d27-0f7f-4610-8894-f87dc861bda4")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4735,7 +4740,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3572ee16-ecef-40d5-9490-932dba9cd1d2")
+			(uuid "2256ad7b-c875-4983-bcb6-49c6e32596c8")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4924,6 +4929,7 @@
 		)
 	)
 	(footprint "MountingHole:MountingHole_3.5mm"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "49eba1e7-4245-46d3-83a9-1cda497dd0d6")
 		(at 139.4 108.59)
@@ -5056,13 +5062,13 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "542e6a90-c9c8-4f68-b6f1-ff8d407e4b9f")
-		(at 83.78 74.44)
+		(at -12.119999 -16.710001)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R10"
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
-			(uuid "63590d05-8887-498e-8bb6-09dd62367984")
+			(uuid "01daa072-2eb6-41f1-a94a-8cd0344e015f")
 			(effects
 				(font
 					(size 1 1)
@@ -5073,7 +5079,7 @@
 		(property "Value" "100k"
 			(at 0 1.43 0)
 			(layer "F.Fab")
-			(uuid "e14abe14-c739-412b-85b3-62db41302897")
+			(uuid "99298fab-9c76-4d9b-a2ed-20b0b8ce997a")
 			(effects
 				(font
 					(size 1 1)
@@ -5085,7 +5091,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ac5da1a6-853b-4373-8727-5d738e18f0cf")
+			(uuid "4999d591-1431-4858-a9f6-3c6803841573")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5097,7 +5103,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "209054f2-a83f-43c7-b987-126b6bc76ac5")
+			(uuid "835e63f4-fa1c-4ad7-b82c-fd780604610b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5286,6 +5292,7 @@
 		)
 	)
 	(footprint "MountingHole:MountingHole_3.5mm"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "556cee11-9448-4ee3-a8d8-6f9b6e871dd2")
 		(at 166.37 108.54)
@@ -5416,6 +5423,7 @@
 		(embedded_fonts no)
 	)
 	(footprint "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "5a890114-e486-4ccb-b7cb-09838f19a4f9")
 		(at 117.78 87.06)
@@ -5728,13 +5736,13 @@
 	(footprint "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "5c392026-61c3-4534-a960-6d0ecfaadb0d")
-		(at 140.2 87.19 -90)
+		(at 44.300001 -3.960001 -90)
 		(descr "LED SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
 		(tags "LED handsolder")
 		(property "Reference" "D1"
 			(at 0 -1.65 270)
 			(layer "F.SilkS")
-			(uuid "877d5ffa-4b56-444e-b699-47f34da59ed5")
+			(uuid "d018c523-e739-412e-bfc5-6fb55a5d70b0")
 			(effects
 				(font
 					(size 1 1)
@@ -5745,7 +5753,7 @@
 		(property "Value" "LED"
 			(at 0 1.65 270)
 			(layer "F.Fab")
-			(uuid "5af1a963-4399-4b7d-9f1e-dc1fbe5383ba")
+			(uuid "20cadc55-a3a2-4668-a572-4d623bd31a7e")
 			(effects
 				(font
 					(size 1 1)
@@ -5757,7 +5765,7 @@
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e60e9c32-eb5d-4b05-a4aa-caa2d4da1b3e")
+			(uuid "76a10cbb-c7a8-466d-890e-07cb6a17f78c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5769,7 +5777,7 @@
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "41ca2ae9-660c-4b8e-97db-d667868c04ae")
+			(uuid "a22fbe2d-cf78-4c8e-890b-6084d02c73bf")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5993,6 +6001,7 @@
 		)
 	)
 	(footprint "MountingHole:MountingHole_3.5mm"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "5d6434c9-8f5b-4e11-a028-ecb69cda3256")
 		(at 120.56 77.09)
@@ -6127,13 +6136,13 @@
 	(footprint "Vertex_Bot:DGQ10_2P18X1P72"
 		(layer "F.Cu")
 		(uuid "716b0c4a-cf22-48bf-9c9a-1d6ff1add84b")
-		(at 144.4489 89.35 180)
+		(at 48.548901 -1.800001 180)
 		(tags "DRV8830DGQR ")
 		(property "Reference" "U2"
 			(at 0 -2.5146 180)
 			(unlocked yes)
 			(layer "F.SilkS")
-			(uuid "436de5ea-f0bd-4784-9351-83c2398607e8")
+			(uuid "5b4f88de-39e5-4de4-aa57-a2f2c870df2d")
 			(effects
 				(font
 					(size 1 1)
@@ -6145,7 +6154,7 @@
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
-			(uuid "437e343a-5259-43b6-99e3-e66faa827357")
+			(uuid "6159cf49-4579-471c-a6fa-8aecebf3cb73")
 			(effects
 				(font
 					(size 1 1)
@@ -6157,7 +6166,7 @@
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0b68e8b9-1f89-4ed1-afa8-cc731355e28f")
+			(uuid "69ec70d6-894f-4d56-80f0-e42aede78080")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6169,7 +6178,7 @@
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b7c84351-7dca-4c8d-8494-f410d8f3c772")
+			(uuid "a39f7f52-b75b-4d35-8f79-45cebe5209ab")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7127,15 +7136,16 @@
 		)
 	)
 	(footprint "MountingHole:MountingHole_3.5mm"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "75009fe5-048f-46f8-93fc-a43988c1a650")
 		(at 101.08 108.62)
 		(descr "Mounting Hole 3.5mm, no annular")
 		(tags "mounting hole 3.5mm no annular")
 		(property "Reference" "H3"
-			(at 0 -4.5 0)
+			(at -0.44 4.88 0)
 			(layer "F.SilkS")
-			(uuid "59ebfa82-00ff-41b5-a42f-8f246239f760")
+			(uuid "a8fff2bb-c69c-4ea4-a421-5ecb62035234")
 			(effects
 				(font
 					(size 1 1)
@@ -7146,7 +7156,7 @@
 		(property "Value" "MountingHole"
 			(at 0 4.5 0)
 			(layer "F.Fab")
-			(uuid "ee258227-c739-44fd-a0ef-5f92f493c210")
+			(uuid "a12b9116-ae12-46fa-a6f5-e9a86a4d0627")
 			(effects
 				(font
 					(size 1 1)
@@ -7158,7 +7168,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c9a0732b-8dc7-4d88-8db5-536acbe53e8e")
+			(uuid "167c7a44-be9f-4f16-94a9-66e31720e7a7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7169,7 +7179,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "dc08db17-0e95-4419-a60c-02ad67150fa4")
+			(uuid "54189f5a-12a3-494e-9983-dc4fbd34fb20")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7259,13 +7269,13 @@
 	(footprint "Vertex_Bot:MAX4466_HORIZONTAL"
 		(layer "F.Cu")
 		(uuid "7655eb3b-3567-4573-9f40-d5807a398ea9")
-		(at 84.515 114.625 180)
+		(at -11.384999 23.474999 180)
 		(descr "Through hole straight socket strip, 1x03, 2.54mm pitch, single row (from Kicad 4.0.7), script generated")
 		(tags "Through hole socket strip THT 1x03 2.54mm single row")
 		(property "Reference" "U11"
 			(at -0.1 -2.96 0)
 			(layer "F.SilkS")
-			(uuid "9e19d439-ff39-4277-9b69-53eff766db64")
+			(uuid "bf792e71-09c7-427e-8389-7620f4c38483")
 			(effects
 				(font
 					(size 1 1)
@@ -7276,7 +7286,7 @@
 		(property "Value" "MAX4466 (RIGHT)"
 			(at 0 8.5852 0)
 			(layer "F.Fab")
-			(uuid "396b71bc-2854-4f21-9fc6-885ebdd415d9")
+			(uuid "e7ab7caa-cf0e-4e5a-ba82-8738d503ba80")
 			(effects
 				(font
 					(size 1 1)
@@ -7288,7 +7298,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "39ed3486-195a-4d33-83dd-095be30fcefb")
+			(uuid "3daf6424-9c7d-41b3-a0c1-a9e9d8bf68dd")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7300,7 +7310,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "90cee053-6fee-4eaf-82cc-412c2b4d57cc")
+			(uuid "cd7f3559-52e1-4c39-b9cd-c2a2d9b0a2de")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7603,13 +7613,13 @@
 	(footprint "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "83fcbd67-37da-414a-ac2a-3668cbf62b0a")
-		(at 155.440001 66.292334)
+		(at 59.540002 -24.857667)
 		(descr "Through hole straight pin header, 1x04, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x04 2.54mm single row")
 		(property "Reference" "J2"
 			(at 0 -2.38 0)
 			(layer "F.SilkS")
-			(uuid "8f360856-f15a-4a59-b9b8-b4f6b258e803")
+			(uuid "568fcff5-7dff-4309-8c27-e7c7a6f550e3")
 			(effects
 				(font
 					(size 1 1)
@@ -7620,7 +7630,7 @@
 		(property "Value" "I2C Extension"
 			(at -0.000001 9.999999 0)
 			(layer "F.Fab")
-			(uuid "0c67f8dd-5c52-4291-9127-b19ade4c2f51")
+			(uuid "cd89088f-95c7-479a-8f11-175d0dc9e7d2")
 			(effects
 				(font
 					(size 1 1)
@@ -7632,7 +7642,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "fb00b31d-5c5a-46cb-8c91-8000e540b863")
+			(uuid "1b95d8f5-eaa9-43b3-91f3-d8d17292c449")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7644,7 +7654,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4bfbf02b-7007-49c9-97a2-727aeb93c562")
+			(uuid "3739a49b-94f4-4f2a-b83a-103d92105910")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7911,13 +7921,13 @@
 	(footprint "TestPoint:TestPoint_Pad_3.0x3.0mm"
 		(layer "F.Cu")
 		(uuid "86c75743-e81d-41ff-a30e-b0cfb8a942ff")
-		(at 73.24 77.85)
+		(at -22.659999 -13.300001)
 		(descr "SMD rectangular pad as test Point, square 3.0mm side length")
 		(tags "test point SMD pad rectangle square")
 		(property "Reference" "TP5"
 			(at 0 -2.398 0)
 			(layer "F.SilkS")
-			(uuid "dfef8f9a-f02a-40c6-93c5-8581ce09566c")
+			(uuid "15851176-14aa-4376-a9aa-3ddc5b85902a")
 			(effects
 				(font
 					(size 1 1)
@@ -7928,7 +7938,7 @@
 		(property "Value" "TestPoint_Flag"
 			(at 0 2.55 0)
 			(layer "F.Fab")
-			(uuid "e169dd00-f79e-4732-a537-201951a1a22b")
+			(uuid "66d94f55-3d85-4b4c-8a56-88683689f406")
 			(effects
 				(font
 					(size 1 1)
@@ -7941,7 +7951,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "fbdc51a1-bc29-4772-801a-ad9f9aeb4a4e")
+			(uuid "7e1fbfc8-1808-4c80-b529-be7f0c4668e0")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7954,7 +7964,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e8f3ad37-8ea1-45a1-a08a-66423c56de5d")
+			(uuid "fd77609a-4bdc-4d97-8a58-f3d6555afc45")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8104,12 +8114,12 @@
 	(footprint "Vertex_Bot:MAX98357"
 		(layer "F.Cu")
 		(uuid "8ab9994d-41a3-4bef-b623-b765d76755da")
-		(at 90.62 86.405701 -90)
+		(at -5.279999 -4.7443 -90)
 		(property "Reference" "U14"
 			(at 0.025402 -1.905 270)
 			(unlocked yes)
 			(layer "F.SilkS")
-			(uuid "98daf590-9d1f-4fea-9c5d-258916ff86b4")
+			(uuid "c94421fc-1dc4-4c90-aac0-5d45d7a2cd74")
 			(effects
 				(font
 					(size 1 1)
@@ -8121,7 +8131,7 @@
 			(at 7.9248 -3.455801 270)
 			(unlocked yes)
 			(layer "F.Fab")
-			(uuid "83d9c018-b3c8-4748-97e9-71bd7ec71764")
+			(uuid "699147f9-e5e9-40d9-bd86-950844d34ea8")
 			(effects
 				(font
 					(size 1 1)
@@ -8134,7 +8144,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3f341542-0461-4294-b4f8-d1a211e6601a")
+			(uuid "1c39a2dc-142c-4ca8-80d1-3de2a3188155")
 			(effects
 				(font
 					(size 1 1)
@@ -8147,7 +8157,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "03f1ead7-3fb8-4366-b5d6-d5f4d0c99086")
+			(uuid "a81a88a0-9f9f-4a56-81f1-3c7295eb74f0")
 			(effects
 				(font
 					(size 1 1)
@@ -8556,13 +8566,13 @@
 	(footprint "Resistor_SMD:R_2512_6332Metric_Pad1.40x3.35mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "8ac3dc52-11d8-45e9-8fe5-36d2140e40c7")
-		(at 148.24 84.8)
+		(at 52.340001 -6.350001)
 		(descr "Resistor SMD 2512 (6332 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R17"
 			(at 2.5 -3.33 0)
 			(layer "F.SilkS")
-			(uuid "db11d350-c765-4389-838b-6c7a013adc74")
+			(uuid "2a8f68f5-2a60-4259-acfd-2a193b996321")
 			(effects
 				(font
 					(size 1 1)
@@ -8573,7 +8583,7 @@
 		(property "Value" "0.22"
 			(at 0 2.63 0)
 			(layer "F.Fab")
-			(uuid "8ac19da6-f556-4b10-9b56-86182aa2b80a")
+			(uuid "052aba48-cebc-4c79-be6a-09a9f316ff3f")
 			(effects
 				(font
 					(size 1 1)
@@ -8585,7 +8595,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "dc654f1e-9e78-43eb-ab84-0371bb56205c")
+			(uuid "25b6c7b0-d563-406c-a5ec-69db6819cdd7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8597,7 +8607,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "76843c43-454b-48a5-8970-986d4689ff58")
+			(uuid "2830c449-7079-4e5c-ac34-c5ea54c9fb57")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8786,6 +8796,7 @@
 		)
 	)
 	(footprint "MountingHole:MountingHole_3.5mm"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "94431ea6-9a6a-43e2-8e1f-371590aedf3c")
 		(at 101.09 43.42)
@@ -8916,6 +8927,7 @@
 		(embedded_fonts no)
 	)
 	(footprint "MountingHole:MountingHole_3.5mm"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "97789b9f-03b1-45b9-bede-ccc28e6621e5")
 		(at 166.37 70.39)
@@ -9048,13 +9060,13 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "9790f4b5-6095-4595-bf8b-03073cd9557b")
-		(at 105.1625 104.58)
+		(at 14.162501 43.529999)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R2"
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
-			(uuid "f7617104-8296-4f73-b992-2e117a9d8ffd")
+			(uuid "43f795a3-8edf-4338-a65d-07e05097c898")
 			(effects
 				(font
 					(size 1 1)
@@ -9065,7 +9077,7 @@
 		(property "Value" "10K"
 			(at 0 1.43 0)
 			(layer "F.Fab")
-			(uuid "493a55e8-1e9b-4974-8759-303981e09676")
+			(uuid "fe439fd1-d87f-4b53-ac9f-20d410e44b2b")
 			(effects
 				(font
 					(size 1 1)
@@ -9077,7 +9089,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "11af2063-97f9-4581-a26c-8655798ce289")
+			(uuid "f653d493-c44a-4d6a-ac3d-64f2df168fa4")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9089,7 +9101,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "bb6270d8-3bd9-4b90-a904-6c8aacc43ac6")
+			(uuid "9fa55e79-b620-4b98-9d40-9b21440a77d2")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9280,13 +9292,13 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "996af25d-2127-4fdd-a159-f315ccfc3baf")
-		(at 149.67 89.21 90)
+		(at 53.770001 -1.940001 90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "capacitor handsolder")
 		(property "Reference" "C4"
 			(at -0.2286 1.4478 90)
 			(layer "F.SilkS")
-			(uuid "4bc00f60-d517-4e4c-972b-2bcf3bf8c45e")
+			(uuid "87212a5c-462a-4099-9f0f-dc184436c8ea")
 			(effects
 				(font
 					(size 1 1)
@@ -9297,7 +9309,7 @@
 		(property "Value" "100nF"
 			(at 0 1.43 90)
 			(layer "F.Fab")
-			(uuid "7454dca8-5e9a-422b-92ae-796f20e5da34")
+			(uuid "1f41b280-5d67-41aa-9eb2-526c4c8c0c80")
 			(effects
 				(font
 					(size 1 1)
@@ -9309,7 +9321,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7530f941-d524-49db-8a4c-c1951e4fbfa2")
+			(uuid "47a34972-c4ca-4b5f-a167-707da831d333")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9321,7 +9333,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e98ece7c-e6d9-416f-aad1-037a9dedaa3b")
+			(uuid "47fff2f0-226f-4891-a8ff-72073194e50e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9510,6 +9522,7 @@
 		)
 	)
 	(footprint "MountingHole:MountingHole_3.5mm"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "9ab7e2ee-d7bf-4eb3-a31d-cfa174a9c8ef")
 		(at 139.49 70.4)
@@ -9640,6 +9653,7 @@
 		(embedded_fonts no)
 	)
 	(footprint "MountingHole:MountingHole_3.5mm"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "a1c0859b-975b-4ceb-8947-fc3755152a34")
 		(at 155.64 54.27)
@@ -9772,13 +9786,13 @@
 	(footprint "TestPoint:TestPoint_Pad_3.0x3.0mm"
 		(layer "F.Cu")
 		(uuid "b07bf965-adf6-40d3-b717-f090e0188a2f")
-		(at 162.64 116.2)
+		(at 66.740001 25.049999)
 		(descr "SMD rectangular pad as test Point, square 3.0mm side length")
 		(tags "test point SMD pad rectangle square")
 		(property "Reference" "TP2"
 			(at 0 -2.398 0)
 			(layer "F.SilkS")
-			(uuid "92d0d7fe-3a47-4c7f-8e0c-1e765662489a")
+			(uuid "55bbceef-f172-4af4-9dc4-6910d66ca00c")
 			(effects
 				(font
 					(size 1 1)
@@ -9789,7 +9803,7 @@
 		(property "Value" "TestPoint_Flag"
 			(at 0 2.55 0)
 			(layer "F.Fab")
-			(uuid "3bcccd90-a60d-4442-9540-34e8b3cd4e69")
+			(uuid "b7a2aaf8-58c5-4fc3-997d-493b63452399")
 			(effects
 				(font
 					(size 1 1)
@@ -9802,7 +9816,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e62f4abc-01e5-423f-b638-f85d9c7e5e89")
+			(uuid "4433fa78-03a6-492c-aa1f-c88225fccd86")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9815,7 +9829,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a35a52e6-c252-437e-92a8-d9036c11fbf7")
+			(uuid "6ee0f8d5-831a-43c4-ab83-53d9dca0f4c4")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9965,12 +9979,12 @@
 	(footprint "Vertex_Bot:INMP441"
 		(layer "F.Cu")
 		(uuid "b223ae41-e99d-4a79-897f-d86128ed4ae6")
-		(at 116.829895 48.215073)
+		(at 20.929896 -42.934928)
 		(property "Reference" "U5"
 			(at -0.8 -4.15 0)
 			(unlocked yes)
 			(layer "F.SilkS")
-			(uuid "fbaeb657-9d00-4088-bf4e-fc678860a5b5")
+			(uuid "3dc37728-86cb-4531-91d3-dcae98c1ae95")
 			(effects
 				(font
 					(size 1 1)
@@ -9982,7 +9996,7 @@
 			(at 3.5052 7.5184 0)
 			(unlocked yes)
 			(layer "F.Fab")
-			(uuid "9a0f9fdf-4b59-4ad1-b772-d096653ee45a")
+			(uuid "fe8040c3-9a05-4651-be88-5773e1d65e9b")
 			(effects
 				(font
 					(size 1 1)
@@ -9995,7 +10009,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5b3d58a5-0c51-49d1-8b15-65009826b34e")
+			(uuid "1e917ad2-6cf9-4df0-a28b-845f33e2e31d")
 			(effects
 				(font
 					(size 1 1)
@@ -10008,7 +10022,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ff07047d-bc10-44d2-90af-960f89cda99e")
+			(uuid "b19643e7-b8ae-40ea-a782-912871e7c640")
 			(effects
 				(font
 					(size 1 1)
@@ -10499,13 +10513,13 @@
 	(footprint "Resistor_SMD:R_2512_6332Metric_Pad1.40x3.35mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "b2b4717f-eef8-4508-828e-635f78eac005")
-		(at 146.04 95.9)
+		(at 50.140001 4.749999)
 		(descr "Resistor SMD 2512 (6332 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R19"
 			(at 0.000001 -2.629999 0)
 			(layer "F.SilkS")
-			(uuid "a0856fff-18ca-440d-9be0-0cdca43e49c2")
+			(uuid "196891f7-c0dd-4bb8-bdac-b99dd47d4ab5")
 			(effects
 				(font
 					(size 1 1)
@@ -10516,7 +10530,7 @@
 		(property "Value" "0.22"
 			(at -0.000001 2.629999 0)
 			(layer "F.Fab")
-			(uuid "cd8a170f-253e-4d15-ad0d-bb5986e2c8fe")
+			(uuid "c034bbd7-08e5-4726-b454-394882474ffb")
 			(effects
 				(font
 					(size 1 1)
@@ -10528,7 +10542,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "224c31e6-64e4-46a3-9486-d8f45072470b")
+			(uuid "3d983bf5-832c-476e-974d-285c1b54a7db")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10540,7 +10554,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "22ba36f6-8186-438c-9a3a-5115cc9bfdf6")
+			(uuid "2ae7f2d7-4d8f-41bc-a442-fc16f2d50a61")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10729,6 +10743,7 @@
 		)
 	)
 	(footprint "MountingHole:MountingHole_3.5mm"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "b36e82d5-1393-460b-a297-cabae5ea40e5")
 		(at 119.94 102.62)
@@ -10863,13 +10878,13 @@
 	(footprint "Vertex_Bot:MAX4466_HORIZONTAL"
 		(layer "F.Cu")
 		(uuid "b98bf175-35af-4569-ac32-1369c8134d37")
-		(at 156.94 110.12)
+		(at 61.040001 18.969999)
 		(descr "Through hole straight socket strip, 1x03, 2.54mm pitch, single row (from Kicad 4.0.7), script generated")
 		(tags "Through hole socket strip THT 1x03 2.54mm single row")
 		(property "Reference" "U10"
 			(at -5.765 -5.8004 0)
 			(layer "F.SilkS")
-			(uuid "cc6dc005-3be0-4991-9066-433a9ac29b02")
+			(uuid "631f4986-0d78-4039-9b64-9361309d7865")
 			(effects
 				(font
 					(size 1 1)
@@ -10880,7 +10895,7 @@
 		(property "Value" "MAX4466 (LEFT)"
 			(at 0 8.5852 0)
 			(layer "F.Fab")
-			(uuid "554043c1-d225-49a2-a17d-54960dfb1bea")
+			(uuid "35a0b131-ebf0-4f40-94f0-52e5e110a7fd")
 			(effects
 				(font
 					(size 1 1)
@@ -10892,7 +10907,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "862c8141-ffea-4789-b0da-aa93c613f435")
+			(uuid "4e80bd14-5fa4-4ac9-af53-462479027362")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10904,7 +10919,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ef26a8b8-8f9f-42b3-b5c3-36020b005234")
+			(uuid "db57567c-5c53-4cd9-bfa3-127230208454")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11207,13 +11222,13 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "cad450e8-faf3-4ae7-a7bf-35ff98484264")
-		(at 105.1625 101.5)
+		(at 14.162501 40.449999)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R3"
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
-			(uuid "1db7a8c7-ee12-418a-aac1-06e690a5a2b1")
+			(uuid "e703994b-b955-4e40-85b3-a63c30ad47d7")
 			(effects
 				(font
 					(size 1 1)
@@ -11224,7 +11239,7 @@
 		(property "Value" "10K"
 			(at 0 1.43 0)
 			(layer "F.Fab")
-			(uuid "e4d18156-bdd5-49a3-a35e-f033e04ba63b")
+			(uuid "fa81bf4e-947e-4348-89ea-b954a0235172")
 			(effects
 				(font
 					(size 1 1)
@@ -11236,7 +11251,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ed421177-6888-406c-a1e8-12101207d852")
+			(uuid "a27b55a3-0dc8-4d88-84b2-8e13246be018")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11248,7 +11263,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2b1557ef-a83c-4887-b5fc-00a92469dbc5")
+			(uuid "f65aa26e-b722-4785-9e75-a60c93cf47a7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11437,6 +11452,7 @@
 		)
 	)
 	(footprint "MountingHole:MountingHole_3.5mm"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "cd854c85-7431-49f6-ba86-cedf9c7efcb5")
 		(at 74.12 108.54)
@@ -11569,13 +11585,13 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "cf076db5-6350-448c-8300-a8e726e55c41")
-		(at 109.7075 104.58)
+		(at 18.707501 43.529999)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R6"
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
-			(uuid "e189d73d-f36e-4918-9555-c5eff4e7f84f")
+			(uuid "32dc81d0-c330-4f3d-97b9-1e16540c8a7f")
 			(effects
 				(font
 					(size 1 1)
@@ -11586,7 +11602,7 @@
 		(property "Value" "10K"
 			(at 0 1.43 0)
 			(layer "F.Fab")
-			(uuid "7d4b1391-d3bc-401d-a1ae-c374dcb888e5")
+			(uuid "99ad2278-f86c-491a-ad9e-11623ddc3371")
 			(effects
 				(font
 					(size 1 1)
@@ -11598,7 +11614,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "02a8add9-34a6-41d2-83b0-1e5864cc8c47")
+			(uuid "6eacf231-5611-42f5-a4de-cb4caca73734")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11610,7 +11626,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9788106d-5601-41eb-b0c5-03b6ccc8ca15")
+			(uuid "0fa398b5-6621-4788-ad69-01b50cd90848")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11799,6 +11815,7 @@
 		)
 	)
 	(footprint "Vertex_Bot:CAM_B_BOARD_VERTICAL"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "cf7130ff-6424-492c-8fca-11dcb8e0fd74")
 		(at 110.7392 77.33 180)
@@ -12496,12 +12513,12 @@
 	(footprint "Vertex_Bot:MPU6050"
 		(layer "F.Cu")
 		(uuid "e4f84401-79c7-4b97-bbc6-9b8d814bc6f4")
-		(at 131.42 63.1863 90)
+		(at 35.520001 -27.963701 90)
 		(property "Reference" "U9"
 			(at 7.0104 -3.4036 90)
 			(unlocked yes)
 			(layer "F.SilkS")
-			(uuid "12c1681e-3f06-4d27-a5e9-ca5a8d622ed1")
+			(uuid "cc7a42b6-6cae-4130-9c21-551b7ff62c18")
 			(effects
 				(font
 					(size 1 1)
@@ -12513,7 +12530,7 @@
 			(at -0.77 -3.3274 90)
 			(unlocked yes)
 			(layer "F.Fab")
-			(uuid "d7fc72a6-23d1-4921-86bb-3be11473a40d")
+			(uuid "26550598-eee8-4193-b3a0-cbe3ac521f2f")
 			(effects
 				(font
 					(size 1 1)
@@ -12526,7 +12543,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "91e4c83a-fdab-4418-986f-561efb08520a")
+			(uuid "9ff88cb4-0dcb-499f-9070-1c12f1ac2567")
 			(effects
 				(font
 					(size 1 1)
@@ -12539,7 +12556,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "dce9137e-92e5-441d-88a3-2787de859763")
+			(uuid "9438c093-85e5-4b3b-aa15-ce58cafe6c6a")
 			(effects
 				(font
 					(size 1 1)
@@ -12907,6 +12924,7 @@
 		)
 	)
 	(footprint "Vertex_Bot:CAM_A_BOARD_VERTICAL"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "fdf38ee6-b04a-44b0-a562-74b6075c23eb")
 		(at 129.74 101.81)
@@ -13504,13 +13522,13 @@
 	(footprint "Connector_PinSocket_2.54mm:PinSocket_2x04_P2.54mm_Horizontal"
 		(layer "B.Cu")
 		(uuid "8e236093-6952-4b0e-b6e6-996bc3c1a72c")
-		(at 109.46 114.400001 -90)
+		(at 123.519999 64.5 -90)
 		(descr "Through hole angled socket strip, 2x04, 2.54mm pitch, 8.51mm socket length, double rows (from Kicad 4.0.7), script generated")
 		(tags "Through hole angled socket strip THT 2x04 2.54mm double row")
 		(property "Reference" "J1"
 			(at -5.65 2.77 90)
 			(layer "B.SilkS")
-			(uuid "b87d9380-d282-451d-95bf-834ebd40fdb8")
+			(uuid "16a36d7b-f301-4bc2-a467-361858d530c3")
 			(effects
 				(font
 					(size 1 1)
@@ -13522,7 +13540,7 @@
 		(property "Value" "Conn_02x04_Odd_Even"
 			(at -5.649999 -10.390001 90)
 			(layer "B.Fab")
-			(uuid "9d111bfc-2fab-4c25-831a-79bfbd546c96")
+			(uuid "f3a5a86f-efbb-4969-820e-69e1aac478e1")
 			(effects
 				(font
 					(size 1 1)
@@ -13535,7 +13553,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "c7466db3-84ef-4be5-8249-a5fab428d1c5")
+			(uuid "6f190a71-d0bf-4ac5-8dd2-c65d9bb220b4")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13547,7 +13565,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "2c7f9850-854f-4026-a5d2-4192b0917d87")
+			(uuid "c3374ab3-6522-4709-a794-68392eacd97e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14353,13 +14371,14 @@
 	(footprint "Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal"
 		(layer "B.Cu")
 		(uuid "9dc9c495-b576-4ca9-a8f3-3ae212b93022")
-		(at 101.94 91.700001)
+		(at 6.040001 0.55)
 		(descr "JST PH series connector, S2B-PH-K (http://www.jst-mfg.com/product/pdf/eng/ePH.pdf), generated with kicad-footprint-generator")
 		(tags "connector JST PH horizontal")
 		(property "Reference" "J5"
-			(at 0.999999 2.55 0)
+			(at 5.899999 32.65 0)
 			(layer "B.SilkS")
-			(uuid "10617cad-ab42-4392-89c8-c5260663c15e")
+			(hide yes)
+			(uuid "e992f305-fd8c-432c-b70c-39858a6315aa")
 			(effects
 				(font
 					(size 1 1)
@@ -14371,7 +14390,7 @@
 		(property "Value" "Right Motor"
 			(at 0.999997 -7.45 0)
 			(layer "B.SilkS")
-			(uuid "799f43ca-5e1c-4db6-8c8b-c81712b31812")
+			(uuid "9e903e89-7709-477e-b781-036aad4c6dd2")
 			(effects
 				(font
 					(size 1 1)
@@ -14384,7 +14403,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "c612d68b-c1dd-449e-90a7-a36df4c8a251")
+			(uuid "e9f5e9d4-ec7e-4843-806f-b5a5362f56b2")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14397,7 +14416,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "91fa69e6-2e9a-4d9f-ae5f-68207eacd3f9")
+			(uuid "e48cb141-0edd-4aba-b15e-dc622bd7c720")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14911,13 +14930,13 @@
 	(footprint "Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal"
 		(layer "B.Cu")
 		(uuid "a84ad05e-58c1-4dae-a5e5-41e49723f7e7")
-		(at 135.540001 91.85)
+		(at 39.640002 0.699999)
 		(descr "JST PH series connector, S2B-PH-K (http://www.jst-mfg.com/product/pdf/eng/ePH.pdf), generated with kicad-footprint-generator")
 		(tags "connector JST PH horizontal")
 		(property "Reference" "J3"
 			(at 1.000003 2.549998 0)
 			(layer "B.SilkS")
-			(uuid "6e64ecd3-ad5e-4c85-b711-2777782c0df5")
+			(uuid "e7387a70-0397-4181-9f44-57df66d76a9f")
 			(effects
 				(font
 					(size 1 1)
@@ -14929,7 +14948,7 @@
 		(property "Value" "Left Motor"
 			(at 0.999999 -7.449999 0)
 			(layer "B.SilkS")
-			(uuid "88ddd6ef-c7bc-47ba-afb4-6135181a314a")
+			(uuid "10dce6ae-ca1b-4e57-a4eb-b6dde1790782")
 			(effects
 				(font
 					(size 1 1)
@@ -14942,7 +14961,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "442a6a43-2673-4730-93fc-cee414835bcf")
+			(uuid "a0356ea6-4ed8-4f72-bbc7-6d7df706ea8d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14955,7 +14974,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "f453c812-7ae3-47a9-af03-00c1401e5d5c")
+			(uuid "4c975d3b-3ee7-44cf-99a0-c711aef633c2")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15560,30 +15579,6 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "5V"
-		(at 71.22 102.06 0)
-		(layer "F.SilkS")
-		(uuid "7146cc65-240b-4d55-8235-be6ece69a558")
-		(effects
-			(font
-				(size 0.8 0.8)
-				(thickness 0.1)
-			)
-			(justify bottom)
-		)
-	)
-	(gr_text "3.3V"
-		(at 71.31 85.82 0)
-		(layer "F.SilkS")
-		(uuid "2accd2fd-a8a7-40f5-ad5d-165d132cbeef")
-		(effects
-			(font
-				(size 0.8 0.8)
-				(thickness 0.1)
-			)
-			(justify bottom)
-		)
-	)
 	(gr_text "SDA"
 		(at 157.239998 71.932334 0)
 		(layer "F.SilkS")
@@ -15644,18 +15639,6 @@
 			(justify left bottom mirror)
 		)
 	)
-	(gr_text "GND"
-		(at 111.21 94.16 0)
-		(layer "B.SilkS")
-		(uuid "3e68bbc2-05e6-4f8a-aee1-f417596395b0")
-		(effects
-			(font
-				(size 0.8 0.8)
-				(thickness 0.1)
-			)
-			(justify left bottom mirror)
-		)
-	)
 	(gr_text "5V"
 		(at 78.65 75.53 270)
 		(layer "B.SilkS")
@@ -15678,6 +15661,30 @@
 				(thickness 0.1)
 			)
 			(justify left bottom mirror)
+		)
+	)
+	(gr_text "FRONT"
+		(at 113.04 148.9 0)
+		(layer "Dwgs.User")
+		(uuid "c21132ca-ac7f-4fd6-9b0f-21f526b05752")
+		(effects
+			(font
+				(size 2 2)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "BACK"
+		(at 116.84 32.7 0)
+		(layer "Dwgs.User")
+		(uuid "96b6e9e3-47e3-478c-b2a3-f659f154e914")
+		(effects
+			(font
+				(size 2 2)
+				(thickness 0.15)
+			)
+			(justify left bottom)
 		)
 	)
 	(gr_text "U11"
@@ -15772,7 +15779,7 @@
 		(layer "Dwgs.User")
 		(uuid "3ed1630d-4af7-4ef1-980f-03e5ccac7501")
 		(pts
-			(xy 106.44 108.7) (xy 111.84 113.3)
+			(xy 122.84 65.7) (xy 128.24 70.3)
 		)
 		(height 0)
 		(orientation 1)
@@ -15794,7 +15801,7 @@
 			(keep_text_aligned yes)
 		)
 		(gr_text "4.6"
-			(at 105.29 111 90)
+			(at 121.69 68 90)
 			(layer "Dwgs.User")
 			(uuid "3ed1630d-4af7-4ef1-980f-03e5ccac7501")
 			(effects
@@ -15924,7 +15931,7 @@
 		(layer "Dwgs.User")
 		(uuid "c46f5ff4-c139-4921-8022-0b13b8b03cec")
 		(pts
-			(xy 108.04 121.3) (xy 101.04 119.1)
+			(xy 139.44 61.1) (xy 132.44 58.9)
 		)
 		(height 0)
 		(orientation 0)
@@ -15946,7 +15953,7 @@
 			(keep_text_aligned yes)
 		)
 		(gr_text "7"
-			(at 104.54 120.15 0)
+			(at 135.94 59.95 0)
 			(layer "Dwgs.User")
 			(uuid "c46f5ff4-c139-4921-8022-0b13b8b03cec")
 			(effects
@@ -16032,22 +16039,6 @@
 				)
 			)
 		)
-	)
-	(segment
-		(start 147.973899 100.000001)
-		(end 149.24 100)
-		(width 0.3)
-		(layer "F.Cu")
-		(net "5V_R2")
-		(uuid "4a16e1f1-236e-488d-a161-3b43035ae1c2")
-	)
-	(segment
-		(start 146.623899 88.850001)
-		(end 148.090001 88.850001)
-		(width 0.3)
-		(layer "F.Cu")
-		(net "5V_R2")
-		(uuid "fcb714b0-e8f7-4e00-a3a0-75584dcd3c69")
 	)
 	(embedded_fonts no)
 )
