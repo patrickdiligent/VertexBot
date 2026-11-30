@@ -4737,7 +4737,7 @@
 		)
 	)
 	(gr_rect
-		(start 60 80)
+		(start 60 82)
 		(end 173 112)
 		(stroke
 			(width 0.05)
@@ -4790,7 +4790,7 @@
 		(layer "Dwgs.User")
 		(uuid "205a8b87-3ace-4bf1-bb8b-ff7463519b05")
 		(pts
-			(xy 173 80) (xy 173 112)
+			(xy 173 82) (xy 174.4 112)
 		)
 		(height 8.1)
 		(orientation 1)
@@ -4811,8 +4811,8 @@
 			(extension_offset 0.5)
 			(keep_text_aligned yes)
 		)
-		(gr_text "32"
-			(at 179.95 96 90)
+		(gr_text "30"
+			(at 179.95 97 90)
 			(layer "Dwgs.User")
 			(uuid "205a8b87-3ace-4bf1-bb8b-ff7463519b05")
 			(effects
