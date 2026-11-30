@@ -15584,30 +15584,6 @@
 			(justify bottom)
 		)
 	)
-	(gr_text "Counter \nRight"
-		(at 74.81 83.64 0)
-		(layer "F.SilkS")
-		(uuid "5f8a70f0-3532-4b52-a8df-4e899a762a48")
-		(effects
-			(font
-				(size 0.8 0.8)
-				(thickness 0.1)
-			)
-			(justify bottom)
-		)
-	)
-	(gr_text "Counter \nLeft"
-		(at 166.63 95.73 0)
-		(layer "F.SilkS")
-		(uuid "974530bf-8868-455f-8cee-b3585af0e705")
-		(effects
-			(font
-				(size 0.8 0.8)
-				(thickness 0.1)
-			)
-			(justify bottom)
-		)
-	)
 	(gr_text "SDA"
 		(at 157.239998 71.932334 0)
 		(layer "F.SilkS")
