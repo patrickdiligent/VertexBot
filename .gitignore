@@ -8,4 +8,5 @@
 **/*.dxf
 **/#auto_saved_files#
 **/*.lck
+MainBoard/VertexBot.stl
 _autosave*
