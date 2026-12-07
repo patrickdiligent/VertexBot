@@ -1,1 +1,8 @@
-**/*.stl
+*.stl
+*.step
+*.3mf
+jlcpcb
+production
+*.json
+*.log
+project.db
