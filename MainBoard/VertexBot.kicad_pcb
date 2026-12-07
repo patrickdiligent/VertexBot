@@ -7965,136 +7965,6 @@
 			)
 		)
 	)
-	(footprint "MountingHole:MountingHole_3.5mm"
-		(layer "F.Cu")
-		(uuid "7ef0c53e-7dd7-4b6c-8df1-35c4451f942a")
-		(at 120.34 139)
-		(descr "Mounting Hole 3.5mm, no annular")
-		(tags "mounting hole 3.5mm no annular")
-		(property "Reference" "H14"
-			(at 0 -4.5 0)
-			(layer "F.SilkS")
-			(uuid "565cf4d1-7631-4b1f-9965-349d21df036a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Value" "MountingHole"
-			(at 0 4.5 0)
-			(layer "F.Fab")
-			(uuid "511e25e8-c853-4832-afc5-3266b7666eaa")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "30e253bd-fa4c-4ffa-aa89-b2dea0df1a57")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Mounting Hole without connection"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "80c455e8-b4d8-47ee-b79f-1623a45a2871")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part #" ""
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "6ca85b2d-98ad-432e-84e9-5fb7d9f3ce77")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Price" ""
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "86b477ae-f9e9-465a-86b8-a5d5518d9dfd")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "MountingHole*")
-		(path "/0191c773-cb8a-4f3c-bb87-1648a6abfea3")
-		(sheetname "/")
-		(sheetfile "VertexBot.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins)
-			)
-		)
-		(attr exclude_from_bom)
-		(duplicate_pad_numbers_are_jumpers no)
-		(fp_circle
-			(center 0 0)
-			(end 3.5 0)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(fill no)
-			(layer "Cmts.User")
-			(uuid "70b30f98-81ec-430d-90c5-40fb888f89f3")
-		)
-		(fp_circle
-			(center 0 0)
-			(end 3.75 0)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.CrtYd")
-			(uuid "4f7515c3-6e30-4167-858c-cc241021d949")
-		)
-		(fp_text user "${REFERENCE}"
-			(at 0.3 0 0)
-			(layer "F.Fab")
-			(uuid "cff57e5c-24d2-45c2-b367-bd064f307713")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(pad "" np_thru_hole circle
-			(at 0 0)
-			(size 3.5 3.5)
-			(drill 3.5)
-			(layers "*.Cu" "*.Mask")
-			(uuid "8dc4cae3-25b9-44a8-8c59-90550336154e")
-		)
-		(embedded_fonts no)
-	)
 	(footprint "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "83fcbd67-37da-414a-ac2a-3668cbf62b0a")
@@ -10045,7 +9915,7 @@
 	(footprint "Vertex_Bot:INMP441"
 		(layer "F.Cu")
 		(uuid "b223ae41-e99d-4a79-897f-d86128ed4ae6")
-		(at 116.054895 124.865073)
+		(at 116.254895 132.965073)
 		(property "Reference" "U5"
 			(at -0.8 -4.15 0)
 			(unlocked yes)
@@ -10812,13 +10682,13 @@
 		(locked yes)
 		(layer "F.Cu")
 		(uuid "b36e82d5-1393-460b-a297-cabae5ea40e5")
-		(at 119.94 102.62)
+		(at 120.54 102.62)
 		(descr "Mounting Hole 3.5mm, no annular")
 		(tags "mounting hole 3.5mm no annular")
 		(property "Reference" "H11"
 			(at 0 -4.5 0)
 			(layer "F.SilkS")
-			(uuid "75ab9872-94aa-4e23-bd9a-246e809ffa5c")
+			(uuid "61eb2c4e-2aa4-4ba8-ad06-4da72c1009cc")
 			(effects
 				(font
 					(size 1 1)
@@ -10829,7 +10699,7 @@
 		(property "Value" "MountingHole"
 			(at 0 4.5 0)
 			(layer "F.Fab")
-			(uuid "be91716d-8eeb-42e9-8efb-a2c9a6029078")
+			(uuid "1bfb727a-e2a0-461f-9ff7-f5b4099eeb61")
 			(effects
 				(font
 					(size 1 1)
@@ -10841,7 +10711,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "73537414-5a7a-4d38-923e-d77293fa211b")
+			(uuid "f5e12157-a2ad-481f-bfaf-c7e1033bfd40")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10853,7 +10723,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9b274476-f5b1-42f2-a399-85e2cd5eb2fd")
+			(uuid "bc2a4073-ae77-4ba8-a84f-6b267c7d8647")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16384,6 +16254,82 @@
 			(at 41.28 86.031365 90)
 			(layer "Dwgs.User")
 			(uuid "f8383aa7-7e76-4d7d-8361-4badab2ecb31")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+	)
+	(dimension
+		(type orthogonal)
+		(layer "Dwgs.User")
+		(uuid "fa079009-1f95-45d6-aa08-3c7853fd896a")
+		(pts
+			(xy 113.34 77.4) (xy 120.54 77.1)
+		)
+		(height 3.7)
+		(orientation 0)
+		(format
+			(prefix "")
+			(suffix "")
+			(units 3)
+			(units_format 0)
+			(precision 4)
+			(suppress_zeroes yes)
+		)
+		(style
+			(thickness 0.05)
+			(arrow_length 1.27)
+			(text_position_mode 0)
+			(arrow_direction outward)
+			(extension_height 0.58642)
+			(extension_offset 0.5)
+			(keep_text_aligned yes)
+		)
+		(gr_text "7.2"
+			(at 116.94 79.95 0)
+			(layer "Dwgs.User")
+			(uuid "fa079009-1f95-45d6-aa08-3c7853fd896a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+	)
+	(dimension
+		(type orthogonal)
+		(layer "Edge.Cuts")
+		(uuid "9113ca1c-cf2c-4c1d-acf8-3a8f8401e17b")
+		(pts
+			(xy 113.34 77.3) (xy 119.94 79.2)
+		)
+		(height 38.1)
+		(orientation 0)
+		(format
+			(prefix "")
+			(suffix "")
+			(units 3)
+			(units_format 0)
+			(precision 4)
+			(suppress_zeroes yes)
+		)
+		(style
+			(thickness 0.05)
+			(arrow_length 1.27)
+			(text_position_mode 0)
+			(arrow_direction outward)
+			(extension_height 0.58642)
+			(extension_offset 0.5)
+			(keep_text_aligned yes)
+		)
+		(gr_text "6.6"
+			(at 116.64 114.25 0)
+			(layer "Edge.Cuts")
+			(uuid "9113ca1c-cf2c-4c1d-acf8-3a8f8401e17b")
 			(effects
 				(font
 					(size 1 1)
