@@ -198,7 +198,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C15401"
+		(property "LCSC Part #" "C23192"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -378,7 +378,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C343025"
+		(property "LCSC Part #" "C14663"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1382,7 +1382,7 @@
 		(path "/4da1446b-df71-422d-b9e4-681f4c39ba46")
 		(sheetname "/")
 		(sheetfile "VertexBot.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 17.49 -0.6058)
@@ -2255,6 +2255,17 @@
 				(font
 					(size 1 1)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C21190"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "fbc2720b-7448-4155-a033-320cb73ba2ef")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -3548,6 +3559,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C21190"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "1936bcaf-218f-416e-8996-dc64599f6d84")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/1ed21317-8ae4-42e2-bcb8-607289c2d076")
 		(sheetname "/")
@@ -4663,6 +4685,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C84256"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "d3eb6b10-b40b-473d-be36-b2b4f1906d40")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/d6cdbe2d-124d-41cd-83e0-a45e6d8e0bc7")
 		(sheetname "/")
@@ -4994,7 +5027,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C15401"
+		(property "LCSC Part #" "C23192"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5174,7 +5207,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C15401"
+		(property "LCSC Part #" "C23192"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5606,7 +5639,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C15458"
+		(property "LCSC Part #" "C25803"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6189,7 +6222,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C264416"
+		(property "LCSC Part #" "C84256"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8512,6 +8545,7 @@
 		(path "/04942208-298b-4066-b6bd-ea6b6eb32dac")
 		(sheetname "/")
 		(sheetfile "VertexBot.kicad_sch")
+		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.7 -1.7)
@@ -8859,7 +8893,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C15401"
+		(property "LCSC Part #" "C23192"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9039,7 +9073,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C343025"
+		(property "LCSC Part #" "C14663"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9590,7 +9624,7 @@
 		(path "/8e32ee0d-4827-4b6d-b7c7-33ff04de1ca8")
 		(sheetname "/")
 		(sheetfile "VertexBot.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
 			(start -6.5 -4.7)
@@ -9867,6 +9901,7 @@
 		(path "/23f83e7c-1684-41ae-885c-d45ca417b094")
 		(sheetname "/")
 		(sheetfile "VertexBot.kicad_sch")
+		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.7 -1.7)
@@ -11407,7 +11442,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C15401"
+		(property "LCSC Part #" "C23192"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11713,7 +11748,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C15401"
+		(property "LCSC Part #" "C23192"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13162,7 +13197,7 @@
 		(path "/b7abd88f-876a-4990-86ab-e1709e469a85")
 		(sheetname "/")
 		(sheetfile "VertexBot.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 4.06 1.46)
@@ -13596,7 +13631,7 @@
 		(path "/d1e449d9-4844-470a-a7a3-4e4948575fae")
 		(sheetname "/")
 		(sheetfile "VertexBot.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -3.87 1.33)
