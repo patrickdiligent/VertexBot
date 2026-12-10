@@ -5782,6 +5782,17 @@
 				(justify left)
 			)
 		)
+		(property "LCSC Part #" "C388626"
+			(at 35.56 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "43c22f2c-67e9-4cd6-8bfc-ca3c9fe1d22e")
 		)

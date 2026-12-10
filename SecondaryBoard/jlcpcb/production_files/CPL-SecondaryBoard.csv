@@ -1,0 +1,22 @@
+Designator,Val,Package,Mid X,Mid Y,Rotation,Layer
+C1,10nf,C_Disc_D5.0mm_W2.5mm_P2.50mm,168.1,-108.2,-90.0,top
+C2,10nf,C_Disc_D5.0mm_W2.5mm_P2.50mm,65.8,-108.2,90.0,top
+D1,LED,LED_D5.0mm,143.095,-88.3,0.0,top
+D2,LED,LED_D5.0mm,78.63,-105.6,0.0,top
+H1,MountingHole,MountingHole_3.5mm,135.5,-98.0,0.0,top
+H2,MountingHole,MountingHole_3.5mm,97.5,-98.0,0.0,top
+J1,694108402002,J_Wurth_WR-DC_694106402002,88.365,-105.8375,0.0,top
+J3,Conn_02x04_Odd_Even,PinHeader_2x04_P2.54mm_Horizontal,109.605,-93.535,90.0,top
+R1,1K,R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal,78.91,-100.29,0.0,top
+R11,4.7K,R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal,168.1,-103.7,0.0,top
+R12,4.7K,R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal,65.3,-103.700001,0.0,top
+R2,150,R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal,143.36,-93.1,180.0,top
+SW2,SW_SPST,L101011MS02Q,115.400001,-107.455,180.0,top
+TP1,5V R2,TestPoint_Pad_3.0x3.0mm,135.3,-88.5,0.0,top
+TP3,RIGHT,TestPoint_Pad_3.0x3.0mm,164.8,-94.8,0.0,top
+TP4,LEFT,TestPoint_Pad_3.0x3.0mm,69.4,-94.8,0.0,top
+TP6,5V R1,TestPoint_Pad_3.0x3.0mm,84.9,-88.4,0.0,top
+U15,S9V11F3S5C3,S9V11F3S5C3,95.740001,-85.770001,180.0,top
+U3,S9V11F3S5C3,S9V11F3S5C3,123.840001,-85.77,180.0,top
+U7,DRV5033AJxLPG,TO-92Flat,62.265,-108.7,90.0,bottom
+U8,DRV5033AJxLPG,TO-92Flat,170.9,-108.63,270.0,bottom

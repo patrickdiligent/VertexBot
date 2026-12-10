@@ -1,0 +1,18 @@
+Comment,Designator,Footprint,LCSC,Quantity
+10nf,"C1,C2",C_Disc_D5.0mm_W2.5mm_P2.50mm,C343025,2
+DRV5033AJxLPG,"U7,U8",TO-92Flat,C201608,2
+150,R2,R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal,,1
+5V R2,TP1,TestPoint_Pad_3.0x3.0mm,,1
+LED,D1,LED_D5.0mm,,1
+Conn_02x04_Odd_Even,J3,PinHeader_2x04_P2.54mm_Horizontal,,1
+LEFT,TP4,TestPoint_Pad_3.0x3.0mm,,1
+4.7K,R11,R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal,,1
+LED,D2,LED_D5.0mm,,1
+1K,R1,R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal,,1
+S9V11F3S5C3,U15,S9V11F3S5C3,,1
+694108402002,J1,J_Wurth_WR-DC_694106402002,,1
+4.7K,R12,R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal,,1
+SW_SPST,SW2,L101011MS02Q,,1
+5V R1,TP6,TestPoint_Pad_3.0x3.0mm,,1
+RIGHT,TP3,TestPoint_Pad_3.0x3.0mm,,1
+S9V11F3S5C3,U3,S9V11F3S5C3,,1
