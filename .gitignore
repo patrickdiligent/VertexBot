@@ -9,3 +9,17 @@
 **/#auto_saved_files#
 **/*.lck
 _autosave*
+Backboard/CAM_B/jlcpcb/project.db
+Backboard/CAM_B/jlcpcb/gerber/CAM_B-NPTH.drl
+Backboard/CAM_B/jlcpcb/gerber/CAM_B-PTH.drl
+Backboard/CAM_B/jlcpcb/production_files/BOM-CAM_B.csv
+Backboard/CAM_B/jlcpcb/production_files/CPL-CAM_B.csv
+MainBoard/VertexBot.csv
+MainBoard/VertexBot.kicad_sch_old
+SecondaryBoard/jlcpcb/project.db
+SecondaryBoard/jlcpcb/gerber/SecondaryBoard-NPTH.drl
+SecondaryBoard/jlcpcb/gerber/SecondaryBoard-PTH.drl
+SecondaryBoard/pcbway_production/2026-12-13-11-58-33/SecondaryBoard.kicad_pcb_bom.csv
+SecondaryBoard/pcbway_production/2026-12-13-11-58-33/SecondaryBoard.kicad_pcb_netlist.ipc
+SecondaryBoard/pcbway_production/2026-12-13-11-58-33/SecondaryBoard.kicad_pcb_positions.csv
+MainBoard/VertexBot.csv
